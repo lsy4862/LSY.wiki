@@ -40,10 +40,11 @@ test
 
 <code>int main()</code>
 
-{
+<syntaxhighlight lang="cpp">
 #include <iostream>
-int main ( int argc,  char **argv ) {
+int main ( int argc,  char **argv ) 
+{
     std::cout << "Hello World!";
     return 0;
 }
-}
+</syntaxhighlight>
