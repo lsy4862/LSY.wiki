@@ -14,3 +14,9 @@
 ----
 * A ? B : c
 *: (조건문) ? ( 참일 때 ) : ( 거짓일 때 )  
+
+<syntaxhighlight lang="cpp">#include <iostream>
+int main ( int argc,  char **argv ) {
+    std::cout << "Hello World!";
+    return 0;
+}</syntaxhighlight>
