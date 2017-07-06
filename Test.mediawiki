@@ -39,3 +39,9 @@ test
 '''blockquote''' 태그는 콜론이 왼쪽 들여쓰기만 해 주는 것에 반해 양쪽 들여쓰기를 적용해 줍니다. 
 
 <code>int main()</code>
+
+<syntaxhighlight lang="cpp">#include <iostream>
+int main ( int argc,  char **argv ) {
+    std::cout << "Hello World!";
+    return 0;
+}</syntaxhighlight>
