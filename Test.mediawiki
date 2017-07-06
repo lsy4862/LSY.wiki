@@ -1,0 +1,14 @@
+Welcome to the LSY wiki!
+
+==Test==
+test
+
+test
+
+line
+----
+::hihi
+::::hihi
+
+===Test1===
+한글이 되나?
