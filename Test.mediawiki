@@ -40,8 +40,7 @@ test
 
 <code>int main()</code>
 
-<syntaxhighlight lang="cpp">
-#include <iostream>
+<syntaxhighlight lang="cpp">#include <iostream>
 int main ( int argc,  char **argv ) 
 {
     std::cout << "Hello World!";
